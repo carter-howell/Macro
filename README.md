@@ -48,7 +48,3 @@ The app stores shortcuts locally in `hotkey_queue.json`, which is ignored by Git
 ## Portfolio
 
 Portfolio page: [Hotkey Folder Macro](https://wchowellarchive.web.app/Projects/Hotkey/Hotkey.html)
-
-## Status
-
-This is an early utility project. My next improvements would be packaging it as a Windows executable, adding import/export for shortcut profiles, improving validation for more key combinations, and adding tests around queue persistence.
