@@ -1,5 +1,7 @@
 # Macro
 
+Status: Completed
+
 I built Macro as a small desktop utility for opening folders with global keyboard shortcuts. I can add one or more folder and hotkey pairs, start the hotkeys, and keep the app running from the system tray.
 
 ![Macro folder hotkey utility interface](media/Hotkey.png)
